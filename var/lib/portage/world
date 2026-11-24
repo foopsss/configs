@@ -5,15 +5,10 @@ app-arch/unrar
 app-arch/unzip
 app-arch/zip
 app-backup/snapper
-app-containers/docker
-app-containers/docker-cli
 app-crypt/seahorse
 app-editors/gnome-text-editor
 app-editors/helix
 app-editors/nano
-app-editors/vscode
-app-emulation/virtualbox
-app-emulation/virtualbox-additions
 app-eselect/eselect-repository
 app-misc/shell-color-scripts
 app-misc/zellij
@@ -32,6 +27,7 @@ dev-lang/fpc
 dev-python/black
 dev-python/flake8
 dev-python/mypy
+dev-python/pydantic
 dev-python/python-lsp-black
 dev-python/python-lsp-server
 dev-util/android-tools
@@ -43,6 +39,7 @@ gnome-base/gnome-light
 gnome-extra/gnome-calculator
 gnome-extra/gnome-system-monitor
 gnome-extra/gnome-tweaks
+llvm-core/lldb
 media-fonts/fonts-meta
 media-fonts/noto-cjk
 media-gfx/gimp
@@ -52,11 +49,10 @@ media-gfx/pinta
 media-libs/libva-intel-media-driver
 media-video/libva-utils
 media-video/pipewire
-media-video/totem
 media-video/wireplumber
-net-libs/nodejs
 net-misc/onedrive
 net-misc/yt-dlp
+net-p2p/transmission
 net-wireless/iw
 sys-apps/flatpak
 sys-apps/fwupd
