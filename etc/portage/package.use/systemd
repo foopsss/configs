@@ -1,3 +1,4 @@
 # Added "boot" to use systemd-boot.
+# Added "cryptsetup" to add encryption support.
 # Added "qrcode" to add support for generating QR codes when a boot failure happens.
-sys-apps/systemd boot qrcode
+sys-apps/systemd boot cryptsetup qrcode
