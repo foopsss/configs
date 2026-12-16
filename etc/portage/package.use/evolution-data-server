@@ -1,0 +1,2 @@
+# Masking the OAuth flags to not pull in webkit-gtk.
+gnome-extra/evolution-data-server -oauth-gtk3 -oauth-gtk4

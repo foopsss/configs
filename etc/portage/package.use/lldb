@@ -1,0 +1,2 @@
+# Added "-tree-sitter" to avoid the dependency on NodeJS.
+llvm-core/lldb -tree-sitter

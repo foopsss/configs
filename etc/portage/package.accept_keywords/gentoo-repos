@@ -1,11 +1,13 @@
 # Packages from ::gentoo that have no stable keywords at all.
 app-misc/zellij
 media-gfx/loupe
+media-video/showtime
 
 # Packages from :gentoo where I do want to use the latest and
 # greatest even if there are stable keywords.
 virtual/dist-kernel
 sys-kernel/gentoo-kernel-bin
+app-crypt/sbctl
 
 # Packages from ::dlang.
 # Many packages require keywording, so it's probably best to just

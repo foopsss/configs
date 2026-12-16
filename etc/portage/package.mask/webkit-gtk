@@ -1,0 +1,2 @@
+# Masking webkit-gtk because it is a long compile.
+net-libs/webkit-gtk
