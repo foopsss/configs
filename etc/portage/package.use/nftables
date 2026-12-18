@@ -1,0 +1,2 @@
+# USE flags required by Portage to install firewalld.
+net-firewall/nftables json python xtables

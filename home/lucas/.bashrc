@@ -18,9 +18,6 @@ if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
 	export MOZ_ENABLE_WAYLAND=1
 fi
 
-# Bash completions for doas.
-complete -F _root_command doas
-
 # Check for the ".bash_custom" file.
 if [ -f ~/.bash_custom ]; then
 	. ~/.bash_custom
@@ -40,3 +37,6 @@ fi
 
 # Show a random colorscript whenever I open the terminal.
 colorscript -r
+
+# Cache the GPG key to sign commits with it.
+export GPG_TTY=$(tty)

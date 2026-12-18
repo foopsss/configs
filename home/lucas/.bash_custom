@@ -36,7 +36,7 @@ GITHUB_FOLDER="$DOCUMENTS_FOLDER/GitHub"
 	alias joinpdf="pdfunite *.pdf output.pdf"
 	alias jpgpdf="mogrify -resize 30% *.jpg && magick *.jpg my_pdf.pdf"
 	alias makepdf="magick \*.png my_pdf.pdf"
-	alias wikibot="cd $DOWNLOADS_FOLDER/pywikibot && source bin/activate && pwb login"
+	alias wikibot="cd $DOCUMENTS_FOLDER/pywikibot && source bin/activate && pwb login"
 	alias zljhx="zellij --layout $CONFIG_FOLDER/zellij/helix.kdl"
 
 # Functions.

@@ -48,6 +48,7 @@ media-gfx/pinta
 media-libs/libva-intel-media-driver
 media-video/libva-utils
 media-video/showtime
+net-firewall/firewalld
 net-misc/networkmanager
 net-misc/onedrive
 net-misc/yt-dlp
