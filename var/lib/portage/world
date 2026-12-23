@@ -32,6 +32,8 @@ dev-python/pydantic
 dev-python/python-lsp-black
 dev-python/python-lsp-server
 dev-util/android-tools
+dev-util/pkgcheck
+dev-util/pkgdev
 dev-vcs/github-desktop
 gnome-base/dconf-editor
 gnome-base/gnome-light
